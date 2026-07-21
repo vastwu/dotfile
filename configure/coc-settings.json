@@ -1,0 +1,62 @@
+{
+  // coc 配置文档 https://github.com/neoclide/coc.nvim/blob/master/doc/coc-config.txt#L348
+
+  "coc.preferences.jumpCommand": "tabe",
+  "javascript.showUnused": true,
+  "javascript.autoClosingTags": true,
+  "tsserver.maxTsServerMemory": 4096,
+  "tsserver.syntaxOnly": false,
+
+  "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": true,
+  "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis": true,
+  "javasciprt.preferences.quoteStyle": "single", 
+
+  "diagnostic": {
+    "enable": false,
+    "displayByAle": true,
+    // "virtualText": true,
+    // "virtualTextCurrentLineOnly": false,
+    // "messageTarget": "echo",
+    // "errorSign": "✖",
+    // "warningSign": "⚠",
+    // "infoSign": "ℹ",
+    // "hintSign": "➤",
+    // "display": {
+    //   "info": "none",
+    //   "hint": "none"
+    // },
+    // "underline": false
+  },
+  "eslint": {
+    "enable": false
+  },
+
+  "suggest.noselect": true,
+  "suggest.detailField": "preview",
+  "suggest.snippetIndicator": "",
+  "suggest.triggerCompletionWait": 10,
+  "suggest.completionItemKindLabels": {
+    "default": "?",
+    "method": "method",
+    "field": "field",
+    "enum": "enum",
+    "property": "property",
+    "interface": "interface",
+    "enumMember": "enumMember"
+  },
+
+  "tsserver.enable": true,
+  "snippets.ultisnips.pythonPrompt": false,
+  /*
+  "languageserver": {
+    "tsgo": {
+      "command": "/ams/lib/node_modules/@typescript/native-preview/bin/tsgo.js",
+      "args": ["--lsp", "--stdio"],
+      "filetypes": ["typescript", "javascript", "typescriptreact", "javascriptreact"],
+      "rootPatterns": ["tsconfig.json"],
+      "settings": {
+      }
+    }
+  }
+  */
+}

@@ -1,0 +1,7 @@
+
+#!/bin/bash
+cd ~/.local/share
+wget curl https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz
+tar -xzf nvim-linux-x86_64.tar.gz
+rm nvim-linux-x86_64.tar.gz
+ln -s ~/.local/share/nvim-linux-x86_64/bin/nvim ~/.local/bin/nvim
